@@ -70,7 +70,7 @@ Depth: 12:
 Results by Andy, generated with `contrib/max_score_calculator.py`, using 100 different random seeds and showing stats per each depth over the 100 runs, using pruning for performance speedup:
 ```
 Depth: 1
-Max max tile: 3.1 mean, 2.0 med, 1.3076696830622025 std, 8 max
+Max max tile: 3.08 mean, 2.0 med, 1.3090454537562863 std, 8 max
 Max score: 1.72 mean, 0.0 med, 2.209434316742635 std, 8 max
 total_state_action_pairs: 4.0 mean, 4.0 med, 0.0 std, 4 max
 
@@ -80,46 +80,72 @@ Max score: 4.44 mean, 4.0 med, 1.251559027772962 std, 8 max
 total_state_action_pairs: 14.72 mean, 16.0 med, 1.8659046063504956 std, 16 max
 
 Depth: 3
-Max max tile: 4.48 mean, 4.0 med, 1.2998461447417544 std, 8 max
-Max score: 8.92 mean, 8.0 med, 2.5206348406701062 std, 16 max
+Max max tile: 4.44 mean, 4.0 med, 1.251559027772962 std, 8 max
+Max score: 8.88 mean, 8.0 med, 2.503118055545924 std, 16 max
 total_state_action_pairs: 47.8 mean, 48.0 med, 7.805126520435142 std, 64 max
 
 Depth: 4
 Max max tile: 8.88 mean, 8.0 med, 2.503118055545924 std, 16 max
 Max score: 17.76 mean, 16.0 med, 5.006236111091848 std, 32 max
-total_state_action_pairs: 128.84 mean, 132.0 med, 25.07138608055008 std, 224 max
+total_state_action_pairs: 128.88 mean, 132.0 med, 25.22589146095732 std, 228 max
 
 Depth: 5
 Max max tile: 8.88 mean, 8.0 med, 2.503118055545924 std, 16 max
 Max score: 22.2 mean, 20.0 med, 6.25779513886481 std, 40 max
-total_state_action_pairs: 320.28 mean, 320.0 med, 78.96582551965122 std, 820 max
+total_state_action_pairs: 320.48 mean, 320.0 med, 80.24618121755077 std, 840 max
 
 Depth: 6
 Max max tile: 8.88 mean, 8.0 med, 2.503118055545924 std, 16 max
 Max score: 22.28 mean, 20.0 med, 6.280254771902179 std, 40 max
-total_state_action_pairs: 633.44 mean, 632.0 med, 248.23893006537082 std, 2892 max
+total_state_action_pairs: 634.12 mean, 632.0 med, 254.44053450659152 std, 2960 max
 
 Depth: 7
 Max max tile: 8.96 mean, 8.0 med, 2.599692289483509 std, 16 max
 Max score: 26.84 mean, 24.0 med, 7.700285708985086 std, 48 max
-total_state_action_pairs: 1218.36 mean, 1168.0 med, 887.3092980466279 std, 9848 max
+total_state_action_pairs: 1218.32 mean, 1168.0 med, 886.9202769133199 std, 9844 max
 
 Depth: 8
 Max max tile: 8.96 mean, 8.0 med, 2.599692289483509 std, 16 max
-Max score: 35.72 mean, 32.0 med, 10.139112387186568 std, 64 max
-total_state_action_pairs: 2373.48 mean, 2104.0 med, 2886.8390273099735 std, 30916 max
+Max score: 35.68 mean, 32.0 med, 10.082539362680425 std, 64 max
+total_state_action_pairs: 2363.6 mean, 2104.0 med, 2789.1760790599055 std, 29928 max
 
 Depth: 9
 Max max tile: 17.76 mean, 16.0 med, 5.006236111091848 std, 32 max
 Max score: 57.76 mean, 52.0 med, 16.26107007549009 std, 104 max
-total_state_action_pairs: 4515.12 mean, 3722.0 med, 8459.411546059213 std, 88532 max
+total_state_action_pairs: 4456.76 mean, 3722.0 med, 7879.871606974318 std, 82696 max
 
 Depth: 10
 Max max tile: 17.76 mean, 16.0 med, 5.006236111091848 std, 32 max
 Max score: 57.8 mean, 52.0 med, 16.261611236282818 std, 104 max
-total_state_action_pairs: 8539.0 mean, 6388.0 med, 22413.669510368 std, 231436 max
+total_state_action_pairs: 8352.92 mean, 6388.0 med, 20563.248388170585 std, 212828 max
 
-runtime: 71.314 seconds
+Depth: 11
+Max max tile: 17.76 mean, 16.0 med, 5.006236111091848 std, 32 max
+Max score: 62.24 mean, 56.0 med, 17.51177889307652 std, 112 max
+total_state_action_pairs: 15515.36 mean, 10592.0 med, 49311.1709200907 std, 506040 max
+
+Depth: 12
+Max max tile: 17.76 mean, 16.0 med, 5.006236111091848 std, 32 max
+Max score: 71.2 mean, 64.0 med, 20.03197444087824 std, 128 max
+total_state_action_pairs: 28449.56 mean, 17784.0 med, 109752.95376201233 std, 1120364 max
+
+Depth: 13
+Max max tile: 17.92 mean, 16.0 med, 5.199384578967018 std, 32 max
+Max score: 75.96 mean, 68.0 med, 21.64066542414994 std, 136 max
+total_state_action_pairs: 51161.88 mean, 28830.0 med, 229012.88107245302 std, 2329688 max
+
+Depth: 14
+Max max tile: 17.92 mean, 16.0 med, 5.199384578967018 std, 32 max
+Max score: 76.04 mean, 68.0 med, 21.802715427212288 std, 136 max
+total_state_action_pairs: 90447.44 mean, 45860.0 med, 453677.200415633 std, 4604320 max
+
+Depth: 15
+Max max tile: 17.92 mean, 16.0 med, 5.199384578967018 std, 32 max
+Max score: 80.48 mean, 72.0 med, 23.014986421894765 std, 144 max
+total_state_action_pairs: 157166.84 mean, 71966.0 med, 860588.4576451704 std, 8719704 max
+
+runtime: 1427.847 seconds
+num random seeds: 100
 ```
 
 Similar results by Andy, generated with `contrib/max_score_calculator.py`, also using seed 42, but with pruning for performance speedup:
