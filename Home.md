@@ -90,4 +90,16 @@ Depth: 18
 Max max tile: 32
 Max score: 132
 total_state_action_pairs: 276396
+
+Depth: 19
+Max max tile: 32
+Max score: 136
+total_state_action_pairs: 412604
+
+Depth: 20
+Max max tile: 32
+Max score: 144
+total_state_action_pairs: 607604
+
+runtime: 75.277 seconds
 ```
