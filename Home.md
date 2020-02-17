@@ -1,1 +1,1 @@
-See results for exhaustive search of 2048 with seed 42 here.
+See results for exhaustive search of 2048 with seed 42 [here](BFS-of-deterministic-2048).
