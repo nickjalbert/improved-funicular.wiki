@@ -1,1 +1,1 @@
-See results for exhaustive search of 2048 with seed 42 [here](BFS-of-deterministic-2048).
+See results for calculating the scores and max_tiles using exhaustive search of 2048 [here](BFS-of-deterministic-2048).
