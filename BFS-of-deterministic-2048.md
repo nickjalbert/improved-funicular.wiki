@@ -79,7 +79,7 @@ runtime: 1427.847 seconds
 num random seeds: 100
 ```
 
-Similar results by Andy, generated with `contrib/max_score_calculator.py`, also using seed 42, but with pruning for performance speedup:
+Results by Andy for a single random seed (42), generated with `contrib/max_score_calculator.py`, with pruning for performance speedup:
 
 ```
 Depth: 1
